@@ -16,6 +16,9 @@ https://www.celestialheavens.com/forum/topic/17435: Might and Magic 6, 7, 8 merg
 [ Echo ]
 https://www.celestialheavens.com/forum/10/16079: Echo's MM8 Monstrosity Modeling v1.0
 
+[CN]
+Chinese community, www.baidu.com.
+
 More: Light of the Soulgem is built upon DaveHer's Redone UI. I have integrated the aforementioned mods and introduced a brand-new continent—the Kubuntu Continent—featuring 9 outdoor maps and 14+ indoor maps. This expansion is designed to allow players to continue their legendary sword-and-sorcery adventures even after completing the main campaigns in the MM678 continent.
 
 Version History:
@@ -47,16 +50,13 @@ This project was first shared within the Chinese community, and I am deeply than
 
 **[DaveHer]**
 > https://www.celestialheavens.com/forum/topic/17435
-> 魔法门 6、7、8 重制整合版
+> 魔法门 6、7、8 Redone整合版，UI很漂亮！
 
 **[Echo]**
 > https://www.celestialheavens.com/forum/10/16079
 > Echo 的 MM8 怪物建模工具 v1.0
 
-**[Malekitsu / Maw-Mod-MMMerge]**
-> https://github.com/Malekitsu/Maw-Mod-MMMerge
-> 在我的模组中，当牛头人种族斧术达到专家级，或其他种族斧术达到大师级时，便可以左手持斧攻击敌人。这部分代码参考了 Malekitsu 项目的实现方案。
-
+国内(www.baidu.com)社区的玩家们。
 ---
 
 ## 补充说明
