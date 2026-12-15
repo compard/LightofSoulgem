@@ -1,6 +1,5 @@
 Top Tips:
-Game Name: Light of Soulgem
-Press Ctrl+L anytime to call Clark, who provides:
+Game Name: Light of Soulgem, Press Ctrl+L anytime to call Clark, who provides:
 1. Detailed damage history per party member
 2. Detail for unvisited oblinks and Unwon arcmage tavern.
 3. Whether you've accessed Energy Chests.
