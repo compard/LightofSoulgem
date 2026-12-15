@@ -77,3 +77,17 @@ This project was first shared within the Chinese community, and I am deeply than
 ---
 
 本项目最早在国内CN社区发布。由衷感谢国内社区全体玩家，正是依靠他们大量的测试工作以及宝贵反馈，完整版游戏才拥有了更加流畅、完善的游玩体验。
+
+## 游戏截图  
+库版图大陆的地图：  
+![image](https://github.com/compard/LightofSoulgem/blob/main/Imgeslib/map.jpg)  
+![image](https://github.com/compard/LightofSoulgem/blob/main/Imgeslib/items.55.jpg)  
+![image](https://github.com/compard/LightofSoulgem/blob/main/Imgeslib/monste9.jpg)  
+![image](https://github.com/compard/LightofSoulgem/blob/main/Imgeslib/pic1.jpg)  
+![image](https://github.com/compard/LightofSoulgem/blob/main/Imgeslib/pic2.png)  
+![image](https://github.com/compard/LightofSoulgem/blob/main/Imgeslib/pic3.png)  
+![image](https://github.com/compard/LightofSoulgem/blob/main/Imgeslib/pic4.png)  
+![image](https://github.com/compard/LightofSoulgem/blob/main/Imgeslib/redone1.jpg)  
+![image](https://github.com/compard/LightofSoulgem/blob/main/Imgeslib/tk06.h18.jpg)  
+![image](https://github.com/compard/LightofSoulgem/blob/main/Imgeslib/tk09.png)  
+![image](https://github.com/compard/LightofSoulgem/blob/main/Imgeslib/tkg0922.png)  
