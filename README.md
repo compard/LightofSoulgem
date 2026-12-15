@@ -31,9 +31,9 @@ This project was first shared within the Chinese community, and I am deeply than
 - **游戏名称：** 灵石之光
 - **随时按下 `Ctrl+L`** 即可召唤“小宝”，他将为你提供：
   1. 每位队伍成员的详细伤害统计记录
-  2. 尚未探索的传送点（oblinks）以及未通关的奥法酒馆详情
+  2. 尚未访问的方尖碑（oblinks）以及需要赢得魔幻牌的酒馆详情
   3. 能量宝箱是否已开启的查询
-  4. 周期性日期提醒（例如硫磺之门重建剩余天数）
+  4. 周期性日期提醒（例如硫磺之门重建剩余天数等等）
 
 ---
 
@@ -76,4 +76,4 @@ This project was first shared within the Chinese community, and I am deeply than
 
 ---
 
-本项目最早在国内社区发布。由衷感谢国内社区全体玩家，正是依靠大家大量的测试工作以及宝贵反馈，完整版游戏才拥有了更加流畅、完善的游玩体验。
+本项目最早在国内CN社区发布。由衷感谢国内社区全体玩家，正是依靠他们大量的测试工作以及宝贵反馈，完整版游戏才拥有了更加流畅、完善的游玩体验。
