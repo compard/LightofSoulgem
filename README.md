@@ -1,2 +1,80 @@
-# LightofSoulgem
-Beyond the world of MM6/7/8 in MMMerge, I have developed a new continent named Kubuntu Continent. Adventurers, welcome to continue your sword-and-sorcery legends on this new land.
+Top Tips:
+Game Name: Light of Soulgem
+Press Ctrl+L anytime to call Clark, who provides:
+1. Detailed damage history per party member
+2. Detail for unvisited oblinks and Unwon arcmage tavern.
+3. Whether you've accessed Energy Chests.
+4. Periodic date reminders (e.g., days until Sulfur Gate rebuilds)
+
+Tips 1:
+I would like to extend my sincere gratitude to the following experts, as well as to the many unsung contributors on the CelestialHeavens forum:
+[ Grayface, Rodril and Cthscr ]
+https://www.celestialheavens.com/forum/topic/16657: Might and Magic 6, 7, 8 merge based on MM8 engine.
+
+[ DaveHer ]
+https://www.celestialheavens.com/forum/topic/17435: Might and Magic 6, 7, 8 merge redone.
+
+[ Echo ]
+https://www.celestialheavens.com/forum/10/16079: Echo's MM8 Monstrosity Modeling v1.0
+
+More: Light of the Soulgem is built upon DaveHer's Redone UI. I have integrated the aforementioned mods and introduced a brand-new continent—the Kubuntu Continent—featuring 9 outdoor maps and 14+ indoor maps. This expansion is designed to allow players to continue their legendary sword-and-sorcery adventures even after completing the main campaigns in the MM678 continent.
+
+Version History:
+--Light of Soulgem 1.x [Exploration of God]
+--Light of Soulgem 2.x [Kingdom of God]
+--Light of Soulgem 3.x [The Secrets of Spacetime], Current Release.
+--Light of Soulgem 4.x [Echoes of Years], Still in development — it's a work in progress (WIP).
+This project was first shared within the Chinese community, and I am deeply thankful to all its members. Thanks to their extensive testing and valuable feedback, the full version now offers a much smoother and more polished gameplay experience.
+# 灵石之光（Light of Soulgem）
+
+## 核心提示
+
+- **游戏名称：** 灵石之光
+- **随时按下 `Ctrl+L`** 即可召唤“小宝”，他将为你提供：
+  1. 每位队伍成员的详细伤害统计记录
+  2. 尚未探索的传送点（oblinks）以及未通关的奥法酒馆详情
+  3. 能量宝箱是否已开启的查询
+  4. 周期性日期提醒（例如硫磺之门重建剩余天数）
+
+---
+
+## 鸣谢
+
+在此，我向以下各位专家，以及 CelestialHeavens 论坛上众多默默奉献的参与者致以诚挚谢意：
+
+**[Grayface、Rodril 与 Cthscr]**
+> https://www.celestialheavens.com/forum/topic/16657
+> 基于 MM8 引擎打造的魔法门 6、7、8 整合版本
+
+**[DaveHer]**
+> https://www.celestialheavens.com/forum/topic/17435
+> 魔法门 6、7、8 重制整合版
+
+**[Echo]**
+> https://www.celestialheavens.com/forum/10/16079
+> Echo 的 MM8 怪物建模工具 v1.0
+
+**[Malekitsu / Maw-Mod-MMMerge]**
+> https://github.com/Malekitsu/Maw-Mod-MMMerge
+> 在我的模组中，当牛头人种族斧术达到专家级，或其他种族斧术达到大师级时，便可以左手持斧攻击敌人。这部分代码参考了 Malekitsu 项目的实现方案。
+
+---
+
+## 补充说明
+
+《灵石之光》基于 DaveHer 的重制 UI 开发。我整合了上述各类模组，并新增了一整片全新大陆——**Kubuntu 大陆**，包含 **9 张野外地图**与 **14 张以上室内地图**。本次拓展内容旨在让玩家通关 MM678 原生大陆主线剧情之后，依旧能够在这片新大陆延续属于自己的剑与魔法传奇冒险。
+
+---
+
+## 版本历史
+
+| 版本 | 副标题 | 状态 |
+|------|--------|------|
+| 灵石之光 1.x | 【神之初探】 | — |
+| 灵石之光 2.x | 【神的国度】 | — |
+| 灵石之光 3.x | 【时空的奥秘】 | ✅ 当前发布版本 |
+| 灵石之光 4.x | 【岁月有声】 | 🚧 开发中（WIP） |
+
+---
+
+本项目最早在国内社区发布。由衷感谢国内社区全体玩家，正是依靠大家大量的测试工作以及宝贵反馈，完整版游戏才拥有了更加流畅、完善的游玩体验。
