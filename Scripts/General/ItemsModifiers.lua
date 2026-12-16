@@ -322,11 +322,71 @@ pop edx
 pop ecx
 retn
 ]])
-
+	-- ===== Club fix (block 1): IsClubItem, preserves ecx/edx, single entry/exit =====
+	-- ecx - item id; returns eax=1 if Club (Subtype==18 and MainSkill==-1)
+	MO.IsClubItem = asmproc([[
+	push esi
+	mov esi, ecx                ; save item id across calls (callees preserve esi)
+	call absolute ]] .. MO.GetItemSubtype .. [[;
+	cmp eax, 18
+	jnz @no
+	mov ecx, esi                ; reload item id for next call
+	call absolute ]] .. MO.GetItemMainSkill .. [[;
+	cmp eax, -1
+	jnz @no
+	xor eax, eax
+	inc eax
+	jmp @done
+	@no:
+	xor eax, eax
+	@done:
+	pop esi
+	retn
+	]])
+	-- ===== Club fix (block 1) end =====
 -- ecx - item id, edx - slot
-	-- preserves ecx
+	-- preserves ecx, edx
 	-- WARNING: expects subtype struct size to be 8 bytes
+	-- ===== Club fix (block 2): IsItemEquipableAtSlot, Club allowed on hands(1/2) only =====
 	MO.IsItemEquipableAtSlot = asmproc([[
+	push ecx
+	push edx
+	call absolute ]] .. MO.IsClubItem .. [[;
+	test eax, eax
+	jz @notclub
+	cmp edx, 1
+	je @club
+	cmp edx, 2
+	je @club
+	; Club but non-hand slot: fall through to vanilla mask
+	pop edx
+	pop ecx
+	xor eax, eax
+	inc eax
+	test edx, edx
+	jz @f1x
+	push ecx
+	mov ecx, edx
+	shl eax, cl
+	pop ecx
+	@f1x:
+	mov edx, eax
+	push ecx
+	call absolute ]] .. MO.GetItemSubtype .. [[;
+	shl eax, 3
+	add eax, ]] .. MO.ItemSubtypes .. [[;
+	mov eax, dword ptr [eax + 4]
+	pop ecx
+	and eax, edx
+	test eax, eax
+	jz @cend
+	xor eax, eax
+	inc eax
+	@cend:
+	retn
+	@notclub:
+	pop edx
+	pop ecx
 	xor eax, eax
 	inc eax
 	test edx, edx
@@ -348,7 +408,15 @@ retn
 	inc eax
 	@end:
 	retn
+	@club:
+	pop edx
+	pop ecx
+	xor eax, eax
+	inc eax
+	retn
 	]])
+	-- ===== Club fix (block 2) end =====
+
 
 	-- 0: skill id; 2: req player level; 4: req skill mastery; 6: req skill level
 	-- 8: ...; 10: player level; 12: skill mastery; 14: skill level
@@ -528,6 +596,14 @@ retn
 	jz @normal
 	jmp absolute 0x467753
 	@normal:
+	; ===== Club fix: allow Club in left hand =====
+	push ecx
+	mov ecx, dword ptr [0xB7CA64]
+	call absolute ]] .. MO.IsClubItem .. [[;
+	pop ecx
+	test eax, eax
+	jnz absolute 0x467753
+	; ===== Club fix end =====
 	cmp esi, 2
 	jne @sword
 	movzx eax, word ptr [ebx + 0x37C]
@@ -542,6 +618,71 @@ retn
 	jl absolute 0x46781A
 	jmp absolute 0x467753
 	]])
+	
+
+	-- 0x46776E rejects any left item while the right hand holds a two-hander.
+	MO.StaffLeftTwoHandGate = asmproc([[
+	cmp dword ptr [ebp - 0xC], 0
+	je absolute 0x467778
+	mov eax, dword ptr [ebx + 0x1C08]
+	test eax, eax
+	jz absolute 0x46781A
+	lea eax, [eax + eax*8]
+	mov eax, dword ptr [ebx + eax*4 + 0x484]
+	test eax, eax
+	jz absolute 0x46781A
+	push esi
+	push edi
+	call absolute ]] .. MO.IsStaffMasterOneHand .. [[;
+	mov edx, eax
+	pop edi
+	pop esi
+	test edx, edx
+	jz absolute 0x46781A
+	push esi
+	push edi
+	mov ecx, dword ptr [0xB7CA64]
+	mov edx, 2
+	call absolute ]] .. MO.IsItemEquipableAtSlot .. [[;
+	mov edx, eax
+	pop edi
+	pop esi
+	test edx, edx
+	jz absolute 0x46781A
+	jmp absolute 0x467778
+	]])
+
+	-- Shield, left slot empty: 0x467675 forces the staff out of the right hand.
+	-- Staff GM keeps the staff and wears the shield.
+	MO.StaffShieldKeepGate = asmproc([[
+	cmp dword ptr [ebp - 0xC], 0
+	je absolute 0x4676E3
+	push eax
+	push edi
+	push esi
+	push edx
+	mov eax, dword ptr [ebx + 0x1C08]
+	test eax, eax
+	jz @fail
+	lea eax, [eax + eax*8]
+	mov eax, dword ptr [ebx + eax*4 + 0x484]
+	test eax, eax
+	jz @fail
+	call absolute ]] .. MO.IsStaffMasterOneHand .. [[;
+	mov ecx, eax
+	jmp @done
+	@fail:
+	xor ecx, ecx
+	@done:
+	pop edx
+	pop esi
+	pop edi
+	pop eax
+	test ecx, ecx
+	jz absolute 0x467682
+	jmp absolute 0x4676E3
+	]])
+
 
 	-- 0x46776E rejects any left item while the right hand holds a two-hander.
 	MO.StaffLeftTwoHandGate = asmproc([[
@@ -848,6 +989,14 @@ retn
 	dec dword ptr [ebp - 4]
 	mov eax, dword ptr [ebp -4]
 	]])
+
+	-- ===== Club fix (block 3): expose IsClubItem + Lua-side slot helpers =====
+	MF.IsClubItem = is_club_item
+	MF.IsItemEquipableAtSlot = is_item_equipable_at_slot
+	MF.CanPlayerWearLeft = can_player_wear_left
+	MF.CanPlayerWearRight = can_player_wear_right
+	MF.CanPlayerWearMissile = can_player_wear_missile
+	-- ===== Club fix (block 3) end =====
 end
 
 
@@ -859,15 +1008,29 @@ MF.GetItemSubtype = get_item_subtype
 local function get_item_main_skill(item_id)
 	return mem.call(MO.GetItemMainSkill, 1, item_id)
 end
+MF.GetItemMainSkill = get_item_main_skill
 
 local function is_twohand_item(item_id)
 	return mem.call(MO.IsItemTwoHand, 1, item_id) ~= 0
 end
+MF.IsTwoHandItem = is_twohand_item
+
+-- ===== Club: Subtype==18 and MainSkill==-1 =====
+local function is_club_item(item_id)
+	if not item_id or item_id < 0 then return false end
+	local sub = mem.call(MO.GetItemSubtype, 1, item_id)
+	if sub ~= 18 then return false end
+	local ms = mem.call(MO.GetItemMainSkill, 1, item_id)
+	return ms == -1
+end
+MF.IsClubItem = is_club_item
+-- ===== Club end =====
 
 local function player_fulfill_req(player, item_id, req_num)
 	return mem.call(MO.PlayerFulfillItemSkillReq, 2, player["?ptr"], item_id, req_num) ~= 0
 end
 MF.PlayerFulfillReq = player_fulfill_req
+
 local function is_item_equipable_at_slot(item_id, slot)
 	return mem.call(MO.IsItemEquipableAtSlot, 2, item_id, slot) ~= 0
 end
@@ -894,6 +1057,8 @@ local function can_player_wear_left(player, item_id)
 		return false
 	end
 	if is_twohand_item(item_id) then return false end
+	-- Club: no skill requirement, always allowed in left hand
+	if is_club_item(item_id) then return true end
 	local right = player.ItemMainHand  > 0 and player.Items[player.ItemMainHand].Number
 	if right and is_twohand_item(right) then
 		if not player_fulfill_req(player, right, 2) then
@@ -1580,6 +1745,7 @@ local function SetItemsModifiersHooks()
 	]])
 	]=]
 
+
 	---------------------------------
 	-- 'of Carnage' bonus
 	NewCode = mem.asmpatch(0x42642E, [[
@@ -1848,4 +2014,3 @@ function events.GameInitialized2()
 end
 
 MF.LogInit2(LogId)
-
