@@ -1,32 +1,32 @@
-Top Tips:
-Game Name: Light of Soulgem, Press Ctrl+L anytime to call Clark, who provides:
-1. Detailed damage history per party member
-2. Detail for unvisited oblinks and Unwon arcmage tavern.
-3. Whether you've accessed Energy Chests.
-4. Periodic date reminders (e.g., days until Sulfur Gate rebuilds)
+## Top Tips:
+Game Name: Light of Soulgem, Press Ctrl+L anytime to call Clark, who provides:  
+1. Detailed damage history per party member.  
+2. Detail for unvisited oblinks and Unwon arcmage tavern.  
+3. Whether you've accessed Energy Chests.  
+4. Periodic date reminders (e.g., days until Sulfur Gate rebuilds)  
 
-Tips 1:
-I would like to extend my sincere gratitude to the following experts, as well as to the many unsung contributors on the CelestialHeavens forum:
-[ Grayface, Rodril and Cthscr ]
+## Tips 1:
+I would like to extend my sincere gratitude to the following experts, as well as to the many unsung contributors on the CelestialHeavens forum:  
+[ Grayface, Rodril and Cthscr ]  
 https://www.celestialheavens.com/forum/topic/16657: Might and Magic 6, 7, 8 merge based on MM8 engine.
 
-[ DaveHer ]
-https://www.celestialheavens.com/forum/topic/17435: Might and Magic 6, 7, 8 merge redone.
+[ DaveHer ]  
+https://www.celestialheavens.com/forum/topic/17435: Might and Magic 6, 7, 8 merge redone.  
 
-[ Echo ]
-https://www.celestialheavens.com/forum/10/16079: Echo's MM8 Monstrosity Modeling v1.0
+[ Echo ]  
+https://www.celestialheavens.com/forum/10/16079: Echo's MM8 Monstrosity Modeling v1.0  
 
 [CN]
-Chinese community, www.baidu.com.
+Chinese community, www.baidu.com.  
 
 More: Light of the Soulgem is built upon DaveHer's Redone UI. I have integrated the aforementioned mods and introduced a brand-new continent—the Kubuntu Continent—featuring 9 outdoor maps and 14+ indoor maps. This expansion is designed to allow players to continue their legendary sword-and-sorcery adventures even after completing the main campaigns in the MM678 continent.
 
-Version History:
---Light of Soulgem 1.x [Exploration of God]
---Light of Soulgem 2.x [Kingdom of God]
---Light of Soulgem 3.x [The Secrets of Spacetime], Current Release.
---Light of Soulgem 4.x [Echoes of Years], Still in development — it's a work in progress (WIP).
-This project was first shared within the Chinese community, and I am deeply thankful to all its members. Thanks to their extensive testing and valuable feedback, the full version now offers a much smoother and more polished gameplay experience.
+## Version History:  
+--Light of Soulgem 1.x [Exploration of God]  
+--Light of Soulgem 2.x [Kingdom of God]  
+--Light of Soulgem 3.x [The Secrets of Spacetime], Current Release.  
+--Light of Soulgem 4.x [Echoes of Years], Still in development — it's a work in progress (WIP).  
+This project was first shared within the Chinese community, and I am deeply thankful to all its members. Thanks to their extensive testing and valuable feedback, the full version now offers a much smoother and more polished gameplay experience.  
 # 灵石之光（Light of Soulgem）
 
 ## 核心提示
@@ -45,18 +45,20 @@ This project was first shared within the Chinese community, and I am deeply than
 在此，我向以下各位专家，以及 CelestialHeavens 论坛上众多默默奉献的参与者致以诚挚谢意：
 
 **[Grayface、Rodril 与 Cthscr]**
-> https://www.celestialheavens.com/forum/topic/16657
-> 基于 MM8 引擎打造的魔法门 6、7、8 整合版本
+> https://www.celestialheavens.com/forum/topic/16657：
+> : 基于 MM8 引擎打造的魔法门 6、7、8 整合版本
 
 **[DaveHer]**
 > https://www.celestialheavens.com/forum/topic/17435
-> 魔法门 6、7、8 Redone整合版，UI很漂亮！
+> : 魔法门 6、7、8 Redone整合版，UI很漂亮！
 
 **[Echo]**
-> https://www.celestialheavens.com/forum/10/16079
+> https://www.celestialheavens.com/forum/10/16079：
 > Echo 的 MM8 怪物建模工具 v1.0
 
-国内(www.baidu.com)社区的玩家们。
+**[国内CN]**
+> https://www.baidu.com
+> ：魔法门社区的玩家们。
 ---
 
 ## 补充说明
