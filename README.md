@@ -1,4 +1,4 @@
-#  Download and install（下载和安装）：
+#  Download and install：
 
 ## English Player:
 
@@ -12,7 +12,9 @@ Download and extract them in order:
 1.Install the Base Full Version of English​ first.  
 2.Download the three Chinese resource packs from "Light of Soulgem3-中文版资源 (CN Resources)", then extract them into the game folder.  
 
-## 英文版用户
+#  下载和安装：
+
+## 英文版玩家：
 
 依次下载如下文件，并依次解压：  
 1.完整版: Light of Soulgem3-[SOST]-GreatDream-20261215  
@@ -24,7 +26,7 @@ Download and extract them in order:
 1.安装英文完整版。  
 2.下载3个中文资源文件，其Release标题为： "Light of Soulgem3-中文版资源 (CN Resources)", 解压到游戏目录。  
 
-
+==========================================================================================================
 # Readme for Light of Soulgem
 
 ## Top Tips:
