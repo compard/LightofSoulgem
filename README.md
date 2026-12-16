@@ -26,7 +26,8 @@ Download and extract them in order:
 1.安装英文完整版。  
 2.下载3个中文资源文件，其Release标题为： "Light of Soulgem3-中文版资源 (CN Resources)", 解压到游戏目录。  
 
-==========================================================================================================
+---
+
 # Readme for Light of Soulgem
 
 ## Top Tips:
