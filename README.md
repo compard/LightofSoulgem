@@ -1,4 +1,34 @@
+#  Download and install（下载和安装）：
+
+## English Player:
+
+Download and extract them in order:  
+1.Base Full Version: Light of Soulgem3-[SOST]-GreatDream-20261215  
+2.Anims folder of Light of Soulgem3  
+3.Apply the latest IncPatch patch: — just extract it into the same folder.  
+
+## Localization is currently Chinese-only. Installation:
+
+1.Install the Base Full Version of English​ first.  
+2.Download the three Chinese resource packs from "Light of Soulgem3-中文版资源 (CN Resources)", then extract them into the game folder.  
+
+## 英文版用户
+
+依次下载如下文件，并依次解压：  
+1.完整版: Light of Soulgem3-[SOST]-GreatDream-20261215  
+2.英文动画音效：Anims folder of Light of Soulgem3  
+3.最新的累积补丁：Apply the latest IncPatch patch: — just extract it into the same folder.  
+
+## 其他语言用户，目前只支持简体中文：
+
+1.安装英文完整版。  
+2.下载3个中文资源文件，其Release标题为： "Light of Soulgem3-中文版资源 (CN Resources)", 解压到游戏目录。  
+
+
+# Readme for Light of Soulgem
+
 ## Top Tips:
+
 Game Name: Light of Soulgem, Press Ctrl+L anytime to call Clark, who provides:  
 1. Detailed damage history per party member.  
 2. Detail for unvisited oblinks and Unwon arcmage tavern.  
@@ -6,6 +36,7 @@ Game Name: Light of Soulgem, Press Ctrl+L anytime to call Clark, who provides:
 4. Periodic date reminders (e.g., days until Sulfur Gate rebuilds)  
 
 ## Tips 1:
+
 I would like to extend my sincere gratitude to the following experts, as well as to the many unsung contributors on the CelestialHeavens forum:  
 [ Grayface, Rodril and Cthscr ]  
 https://www.celestialheavens.com/forum/topic/16657: Might and Magic 6, 7, 8 merge based on MM8 engine.
@@ -19,7 +50,7 @@ https://www.celestialheavens.com/forum/10/16079: Echo's MM8 Monstrosity Modeling
 [CN]
 Chinese community, www.baidu.com.  
 
-More: Light of the Soulgem is built upon DaveHer's Redone UI. I have integrated the aforementioned mods and introduced a brand-new continent—the Kubuntu Continent—featuring 9 outdoor maps and 14+ indoor maps. This expansion is designed to allow players to continue their legendary sword-and-sorcery adventures even after completing the main campaigns in the MM678 continent.
+More: Light of the Soulgem is built upon DaveHer's Redone UI. I have integrated the aforementioned mods and introduced a brand-new continent—the Kubuntu Continent—featuring 9 outdoor maps and 14+ dungeon maps. This expansion is designed to allow players to continue their legendary sword-and-sorcery adventures even after completing the main campaigns in the MM678 continent.
 
 ## Version History:  
 --Light of Soulgem 1.x [Exploration of God]  
@@ -63,7 +94,7 @@ This project was first shared within the Chinese community, and I am deeply than
 
 ## 补充说明
 
-《灵石之光》基于 DaveHer 的重制 UI 开发。我整合了上述各类模组，并新增了一整片全新大陆——**Kubuntu 大陆**，包含 **9 张野外地图**与 **14 张以上室内地图**。本次拓展内容旨在让玩家通关 MM678 原生大陆主线剧情之后，依旧能够在这片新大陆延续属于自己的剑与魔法传奇冒险。
+《灵石之光》基于 DaveHer 的重制 UI 开发，整合了上述各类模组，并新增了一块全新大陆——**Kubuntu 大陆**，包含 **9 张野外地图**与 **14 张以上室内地图**。本次拓展内容旨在让玩家通关 MM678 原生大陆主线剧情之后，依旧能够在这片新大陆延续属于自己的剑与魔法传奇冒险。
 
 ---
 
