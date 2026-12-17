@@ -5,7 +5,7 @@
 Download and extract them in order:  
 1.Base Full Version: Light of Soulgem3-[SOST]-GreatDream-20261215  
 2.Anims folder of Light of Soulgem3  
-3.Apply the latest IncPatch patch: — just extract it into the same folder.  
+3.Apply the latest IncPatch patch: just extract it into the same folder, overwrite exists  
 
 ## Localization is currently Chinese-only. Installation:
 
@@ -14,12 +14,12 @@ Download and extract them in order:
 
 #  下载和安装：
 
-## 英文版玩家：
+## 英文版：
 
 依次下载如下文件，并依次解压：  
 1.完整版: Light of Soulgem3-[SOST]-GreatDream-20261215  
 2.英文动画音效：Anims folder of Light of Soulgem3  
-3.最新的累积补丁：Apply the latest IncPatch patch: — just extract it into the same folder.  
+3.最新的累积补丁：下载并解压到游戏目录，覆盖已经存在的文件
 
 ## 其他语言用户，目前只支持简体中文：
 
@@ -32,7 +32,7 @@ Download and extract them in order:
 
 ## Top Tips:
 
-Game Name: Light of Soulgem, Press Ctrl+L anytime to call Clark, who provides:  
+Game Name: Light of Soulgem, Press Ctrl+L anytime to call the in-game assistant "Clark", who provides:  
 1. Detailed damage history per party member.  
 2. Detail for unvisited oblinks and Unwon arcmage tavern.  
 3. Whether you've accessed Energy Chests.  
@@ -66,7 +66,7 @@ This project was first shared within the Chinese community, and I am deeply than
 ## 核心提示
 
 - **游戏名称：** 灵石之光
-- **随时按下 `Ctrl+L`** 即可召唤“小宝”，他将为你提供：
+- **随时按下 `Ctrl+L`** 即可召唤游戏助手，“小宝”，他将为你提供：
   1. 每位队伍成员的详细伤害统计记录
   2. 尚未访问的方尖碑（oblinks）以及需要赢得魔幻牌的酒馆详情
   3. 能量宝箱是否已开启的查询
