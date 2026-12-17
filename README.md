@@ -2,7 +2,7 @@
 
 ## English Player:
 
-Download and extract them in order:  
+Download and extract them at Releases Page in order:  
 1.Base Full Version: Light of Soulgem3-[SOST]-GreatDream-20261215  
 2.Anims folder of Light of Soulgem3  
 3.Apply the latest IncPatch patch: just extract it into the same folder, overwrite exists  
@@ -16,7 +16,7 @@ Download and extract them in order:
 
 ## 英文版：
 
-依次下载如下文件，并依次解压：  
+在Release页面依次下载如下文件，并依次解压：  
 1.完整版: Light of Soulgem3-[SOST]-GreatDream-20261215  
 2.英文动画音效：Anims folder of Light of Soulgem3  
 3.最新的累积补丁：下载并解压到游戏目录，覆盖已经存在的文件
