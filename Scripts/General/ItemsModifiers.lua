@@ -252,16 +252,16 @@ end
 
 -- Base Recovery Time when player has only shield or broken items in arms (i.e. unarmed)
 -- MM8 default values: 60 if player has Unarmed skill, 100 otherwise
-asmpatch(0x48D6B3, [[
-jnz @skill
-mov eax, ]] .. (MM.UnarmedDelayNoSkill or 100) .. [[;
-;mov dword ptr [ebp - 4], eax
-;jmp absolute 0x48D6BE
-jmp @end
-@skill:
-mov eax, ]] .. (MM.UnarmedDelay or 60) .. [[;
-@end:
-]], 0x48D6BC - 0x48D6B3)
+	asmpatch(0x48D6B3, [[
+	jnz @skill
+	mov eax, ]] .. (MM.UnarmedDelayNoSkill or 100) .. [[;
+	;mov dword ptr [ebp - 4], eax
+	;jmp absolute 0x48D6BE
+	jmp @end
+	@skill:
+	mov eax, ]] .. (MM.UnarmedDelay or 60) .. [[;
+	@end:
+	]], 0x48D6BC - 0x48D6B3)
 
 local function SetItemsExtraHooks()
 	-- ecx - item id
@@ -299,29 +299,29 @@ local function SetItemsExtraHooks()
 
 	-- Staff GrandMaster: one-handed staff + left weapon
 -- eax - item id, ebx - player ptr; returns 1 only for Staff GM
-MO.IsStaffMasterOneHand = asmproc([[
-push ecx
-push edx
-mov ecx, eax
-call absolute ]] .. MO.GetItemMainSkill .. [[;
-test eax, eax
-jnz @no
-push 0
-mov ecx, ebx
-call absolute 0x48EF4F
-mov ecx, eax
-call absolute ]] .. MO.SplitSkill .. [[;
-cmp edx, 4
-jl @no
-mov eax, 1
-jmp @end
-@no:
-xor eax, eax
-@end:
-pop edx
-pop ecx
-retn
-]])
+	MO.IsStaffMasterOneHand = asmproc([[
+	push ecx
+	push edx
+	mov ecx, eax
+	call absolute ]] .. MO.GetItemMainSkill .. [[;
+	test eax, eax
+	jnz @no
+	push 0
+	mov ecx, ebx
+	call absolute 0x48EF4F
+	mov ecx, eax
+	call absolute ]] .. MO.SplitSkill .. [[;
+	cmp edx, 4
+	jl @no
+	mov eax, 1
+	jmp @end
+	@no:
+	xor eax, eax
+	@end:
+	pop edx
+	pop ecx
+	retn
+	]])
 	-- ===== Club fix (block 1): IsClubItem, preserves ecx/edx, single entry/exit =====
 	-- ecx - item id; returns eax=1 if Club (Subtype==18 and MainSkill==-1)
 	MO.IsClubItem = asmproc([[
@@ -828,7 +828,32 @@ retn
 	mov edx, 2
 	call absolute ]] .. MO.IsItemEquipableAtSlot .. [[;
 	test eax, eax
-	jz absolute 0x4674EC
+	jnz @leftok
+	; 左手不可放：若右手是“真·双手武器”(普通矛)，则回退去替换右手
+	push ecx
+	push edx
+	mov ecx, dword ptr [0xB7CA64]
+	call absolute ]] .. MO.IsItemTwoHand .. [[;
+	test eax, eax
+	jz @noright
+	mov eax, dword ptr [ebx + 0x1C08]
+	test eax, eax
+	jz @noright
+	lea eax, [eax + eax*8]
+	mov eax, dword ptr [ebx + eax*4 + 0x484]
+	test eax, eax
+	jz @noright
+	call absolute ]] .. MO.IsStaffMasterOneHand .. [[;
+	test eax, eax
+	jnz @noright
+	jmp absolute 0x4674EC
+	@noright:
+	pop edx
+	pop ecx
+	jmp absolute 0x4674EC
+	@leftok:
+	pop edx
+	pop ecx
 	]], 0x4674C7 - 0x4674B8)
 
 	--   Two-hand item in right hand
